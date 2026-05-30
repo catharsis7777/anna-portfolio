@@ -1,2 +1,5 @@
 # anna-portfolio
-Visual Designer · Motion &amp; Visual Storytelling
+
+Visual Designer · Motion & Visual Storytelling
+
+GitHub Pages portfolio site.
